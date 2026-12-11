@@ -8,11 +8,10 @@ Entry for the make.fun bounty `u-jackxyz72-the-3-ingredient-home-recipe-that-tas
 one line of at most 160 characters — a 3-ingredient home recipe that tastes
 expensive, naming the three ingredients and the one small trick that elevates it.
 
-The trick: mushrooms cooked dry, with no fat at all, until they give up their
-water, squeak against the pan and turn mahogany — the dry-sear concentrates
-their flavour the way a steakhouse kitchen does, and only then does the cream
-go in. Three cheap ingredients, one exact cue, a result that tastes like it
-came off a grill-house menu.
+The trick: shelf gnocchi fried in foaming brown butter until the bottoms go
+crisp, then sage leaves crisped in that same nutty fat — exact quantities
+(500g, 12 leaves, 3 minutes), an exact doneness cue, and a result that reads
+like a $30 bistro plate. Three cheap ingredients, one pan, one transformation.
 
 `main.ts` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`).
